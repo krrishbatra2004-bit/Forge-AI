@@ -1,0 +1,66 @@
+part_no,description,category,stock,unit,unit_price_usd,warehouse_location,preferred_supplier
+ME-101,Fuel Injector Nozzle Mk2,Main Engine,4,pcs,162.00,WH-B-02,Nordic Marine Supply
+AP-102,Cylinder Liner O-Ring Kit Mk3,Auxiliary Pumps,7,pcs,254.00,WH-C-03,Pacific Spares Pte Ltd
+VP-103,Exhaust Valve Spindle Mk1,Valves & Piping,10,pcs,136.00,WH-D-04,Nordic Marine Supply
+ES-104,Piston Ring Set Mk2,Electrical & Sensors,13,pcs,243.00,WH-A-05,Pacific Spares Pte Ltd
+SD-105,Turbocharger Bearing Mk3,Safety & Deck,16,set,150.00,WH-B-06,Nordic Marine Supply
+ME-106,Cooling Water Impeller Mk1,Main Engine,19,pcs,247.00,WH-C-07,Pacific Spares Pte Ltd
+AP-107,Bilge Pump Mechanical Seal Mk2,Auxiliary Pumps,22,pcs,339.00,WH-D-08,Nordic Marine Supply
+VP-108,Ballast Pump Shaft Mk3,Valves & Piping,25,pcs,221.00,WH-A-09,Pacific Spares Pte Ltd
+ES-109,Lube Oil Gear Pump Mk1,Electrical & Sensors,3,pcs,328.00,WH-B-10,Nordic Marine Supply
+SD-110,Boiler Feed Check Valve Mk2,Safety & Deck,6,set,235.00,WH-C-11,Pacific Spares Pte Ltd
+ME-111,High-Pressure Relief Valve Mk3,Main Engine,9,pcs,332.00,WH-D-12,Nordic Marine Supply
+AP-112,Butterfly Isolation Valve Mk1,Auxiliary Pumps,12,pcs,234.00,WH-A-01,Pacific Spares Pte Ltd
+VP-113,Sea Chest Strainer Basket Mk2,Valves & Piping,15,pcs,116.00,WH-B-02,Nordic Marine Supply
+ES-114,Flange Spiral Gasket Mk3,Electrical & Sensors,18,pcs,223.00,WH-C-03,Pacific Spares Pte Ltd
+SD-115,Hydraulic Hose Assembly Mk1,Safety & Deck,21,set,130.00,WH-D-04,Nordic Marine Supply
+ME-116,Pressure Transmitter 0-25 bar Mk2,Main Engine,24,pcs,227.00,WH-A-05,Pacific Spares Pte Ltd
+AP-117,Exhaust Gas Thermocouple Mk3,Auxiliary Pumps,2,pcs,319.00,WH-B-06,Nordic Marine Supply
+VP-118,Main Switchboard Relay Mk1,Valves & Piping,5,pcs,201.00,WH-C-07,Pacific Spares Pte Ltd
+ES-119,Oil Mist Detector Sensor Mk2,Electrical & Sensors,8,pcs,308.00,WH-D-08,Nordic Marine Supply
+SD-120,Immersion Suit Kit Mk3,Safety & Deck,11,set,215.00,WH-A-09,Pacific Spares Pte Ltd
+ME-121,Lifeboat Release Hook Pin Mk1,Main Engine,14,pcs,312.00,WH-B-10,Nordic Marine Supply
+AP-122,Fire Hose Brass Coupling Mk2,Auxiliary Pumps,17,pcs,404.00,WH-C-11,Pacific Spares Pte Ltd
+VP-123,Cargo Hold Bilge Alarm Mk3,Valves & Piping,20,pcs,96.00,WH-D-12,Nordic Marine Supply
+ES-124,Fuel Injector Nozzle Mk1,Electrical & Sensors,23,pcs,203.00,WH-A-01,Pacific Spares Pte Ltd
+SD-125,Cylinder Liner O-Ring Kit Mk2,Safety & Deck,1,set,110.00,WH-B-02,Nordic Marine Supply
+ME-126,Exhaust Valve Spindle Mk3,Main Engine,4,pcs,207.00,WH-C-03,Pacific Spares Pte Ltd
+AP-127,Piston Ring Set Mk1,Auxiliary Pumps,7,pcs,299.00,WH-D-04,Nordic Marine Supply
+VP-128,Turbocharger Bearing Mk2,Valves & Piping,10,pcs,181.00,WH-A-05,Pacific Spares Pte Ltd
+ES-129,Cooling Water Impeller Mk3,Electrical & Sensors,13,pcs,288.00,WH-B-06,Nordic Marine Supply
+SD-130,Bilge Pump Mechanical Seal Mk1,Safety & Deck,16,set,195.00,WH-C-07,Pacific Spares Pte Ltd
+ME-131,Ballast Pump Shaft Mk2,Main Engine,19,pcs,292.00,WH-D-08,Nordic Marine Supply
+AP-132,Lube Oil Gear Pump Mk3,Auxiliary Pumps,22,pcs,384.00,WH-A-09,Pacific Spares Pte Ltd
+VP-133,Boiler Feed Check Valve Mk1,Valves & Piping,25,pcs,266.00,WH-B-10,Nordic Marine Supply
+ES-134,High-Pressure Relief Valve Mk2,Electrical & Sensors,3,pcs,183.00,WH-C-11,Pacific Spares Pte Ltd
+SD-135,Butterfly Isolation Valve Mk3,Safety & Deck,6,set,90.00,WH-D-12,Nordic Marine Supply
+ME-136,Sea Chest Strainer Basket Mk1,Main Engine,9,pcs,187.00,WH-A-01,Pacific Spares Pte Ltd
+AP-137,Flange Spiral Gasket Mk2,Auxiliary Pumps,12,pcs,279.00,WH-B-02,Nordic Marine Supply
+VP-138,Hydraulic Hose Assembly Mk3,Valves & Piping,15,pcs,161.00,WH-C-03,Pacific Spares Pte Ltd
+ES-139,Pressure Transmitter 0-25 bar Mk1,Electrical & Sensors,18,pcs,268.00,WH-D-04,Nordic Marine Supply
+SD-140,Exhaust Gas Thermocouple Mk2,Safety & Deck,21,set,175.00,WH-A-05,Pacific Spares Pte Ltd
+ME-141,Main Switchboard Relay Mk3,Main Engine,24,pcs,272.00,WH-B-06,Nordic Marine Supply
+AP-142,Oil Mist Detector Sensor Mk1,Auxiliary Pumps,2,pcs,364.00,WH-C-07,Pacific Spares Pte Ltd
+VP-143,Immersion Suit Kit Mk2,Valves & Piping,5,pcs,246.00,WH-D-08,Nordic Marine Supply
+ES-144,Lifeboat Release Hook Pin Mk3,Electrical & Sensors,8,pcs,353.00,WH-A-09,Pacific Spares Pte Ltd
+SD-145,Fire Hose Brass Coupling Mk1,Safety & Deck,11,set,70.00,WH-B-10,Nordic Marine Supply
+ME-146,Cargo Hold Bilge Alarm Mk2,Main Engine,14,pcs,167.00,WH-C-11,Pacific Spares Pte Ltd
+AP-147,Fuel Injector Nozzle Mk3,Auxiliary Pumps,17,pcs,259.00,WH-D-12,Nordic Marine Supply
+VP-148,Cylinder Liner O-Ring Kit Mk1,Valves & Piping,20,pcs,141.00,WH-A-01,Pacific Spares Pte Ltd
+ES-149,Exhaust Valve Spindle Mk2,Electrical & Sensors,23,pcs,248.00,WH-B-02,Nordic Marine Supply
+SD-150,Piston Ring Set Mk3,Safety & Deck,1,set,155.00,WH-C-03,Pacific Spares Pte Ltd
+ME-151,Turbocharger Bearing Mk1,Main Engine,4,pcs,252.00,WH-D-04,Nordic Marine Supply
+AP-152,Cooling Water Impeller Mk2,Auxiliary Pumps,7,pcs,344.00,WH-A-05,Pacific Spares Pte Ltd
+VP-153,Bilge Pump Mechanical Seal Mk3,Valves & Piping,10,pcs,226.00,WH-B-06,Nordic Marine Supply
+ES-154,Ballast Pump Shaft Mk1,Electrical & Sensors,13,pcs,333.00,WH-C-07,Pacific Spares Pte Ltd
+SD-155,Lube Oil Gear Pump Mk2,Safety & Deck,16,set,240.00,WH-D-08,Nordic Marine Supply
+ME-156,Boiler Feed Check Valve Mk3,Main Engine,19,pcs,147.00,WH-A-09,Pacific Spares Pte Ltd
+AP-157,High-Pressure Relief Valve Mk1,Auxiliary Pumps,22,pcs,239.00,WH-B-10,Nordic Marine Supply
+VP-158,Butterfly Isolation Valve Mk2,Valves & Piping,25,pcs,121.00,WH-C-11,Pacific Spares Pte Ltd
+ES-159,Sea Chest Strainer Basket Mk3,Electrical & Sensors,3,pcs,228.00,WH-D-12,Nordic Marine Supply
+SD-160,Flange Spiral Gasket Mk1,Safety & Deck,6,set,135.00,WH-A-01,Pacific Spares Pte Ltd
+ME-161,Hydraulic Hose Assembly Mk2,Main Engine,9,pcs,232.00,WH-B-02,Nordic Marine Supply
+AP-162,Pressure Transmitter 0-25 bar Mk3,Auxiliary Pumps,12,pcs,324.00,WH-C-03,Pacific Spares Pte Ltd
+VP-163,Exhaust Gas Thermocouple Mk1,Valves & Piping,15,pcs,206.00,WH-D-04,Nordic Marine Supply
+ES-164,Main Switchboard Relay Mk2,Electrical & Sensors,18,pcs,313.00,WH-A-05,Pacific Spares Pte Ltd
+SD-165,Oil Mist Detector Sensor Mk3,Safety & Deck,21,set,220.00,WH-B-06,Nordic Marine Supply

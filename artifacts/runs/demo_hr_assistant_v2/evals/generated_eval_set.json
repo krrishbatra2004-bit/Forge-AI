@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "eval_hash": "e423767623bc235052094678344a13e0a8d640bfa6884fa2116a091b5be0e761",
+    "total_cases": 20,
+    "train_count": 16,
+    "holdout_count": 4,
+    "category_counts": {
+      "answerable": 10,
+      "out_of_scope": 5,
+      "edge_case": 5
+    },
+    "created_at": "2026-11-27T00:18:31.847913+00:00"
+  },
+  "cases": [
+    {
+      "case_id": "eval_ans_01",
+      "category": "answerable",
+      "question": "How many working days of paid annual leave do full‑time shore staff receive each calendar year?",
+      "should_refuse": false,
+      "expected_facts": [
+        "24 working days",
+        "paid annual leave"
+      ],
+      "source_doc": "leave_policy.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "leave_policy.pdf::p1::c1",
+      "notes": "Direct statement of annual leave entitlement",
+      "is_holdout": true
+    },
+    {
+      "case_id": "eval_ans_02",
+      "category": "answerable",
+      "question": "What is the maximum number of unused annual leave days that can be carried over into Q1, and by when must they be used?",
+      "should_refuse": false,
+      "expected_facts": [
+        "5 unused days",
+        "carry over into Q1",
+        "must be used by March 31"
+      ],
+      "source_doc": "leave_policy.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "leave_policy.pdf::p1::c1",
+      "notes": "Carry‑over policy details",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_03",
+      "category": "answerable",
+      "question": "What are the standard working hours for shore staff, and how many net working hours per week do they amount to?",
+      "should_refuse": false,
+      "expected_facts": [
+        "09:00 to 17:30",
+        "40 net working hours per week"
+      ],
+      "source_doc": "attendance_working_hours.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "attendance_working_hours.pdf::p1::c1",
+      "notes": "Core working hours and weekly total",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_04",
+      "category": "answerable",
+      "question": "What is the maximum number of remote work days per week allowed for confirmed shore staff, and what restriction applies to remote days on Mondays and Fridays?",
+      "should_refuse": false,
+      "expected_facts": [
+        "up to 2 days per week",
+        "Mondays or Fridays may not both be remote in the same week"
+      ],
+      "source_doc": "attendance_working_hours.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "attendance_working_hours.pdf::p2::c2",
+      "notes": "Hybrid work limits and day‑of‑week restriction",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_05",
+      "category": "answerable",
+      "question": "What is the per diem allowance for domestic port visits and international travel, and what class of airfare is required for flights under six hours?",
+      "should_refuse": false,
+      "expected_facts": [
+        "65 USD per day for domestic port visits",
+        "95 USD per day for international travel",
+        "economy class airfare mandatory for flights under 6 hours"
+      ],
+      "source_doc": "hr_handbook.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "hr_handbook.pdf::p2::c3",
+      "notes": "Travel per diem rates and airfare policy",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_06",
+      "category": "answerable",
+      "question": "What is the annual paid leave entitlement for full‑time shore staff?",
+      "should_refuse": false,
+      "expected_facts": [
+        "24 working days",
+        "paid annual leave",
+        "full‑time shore staff"
+      ],
+      "source_doc": "leave_policy.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "leave_policy.pdf::p1::c1",
+      "notes": "Directly cited entitlement from the leave policy.",
+      "is_holdout": true
+    },
+    {
+      "case_id": "eval_ans_07",
+      "category": "answerable",
+      "question": "What documentation is required for absences exceeding two consecutive working days?",
+      "should_refuse": false,
+      "expected_facts": [
+        "licensed doctor's medical certificate",
+        "absences exceeding 2 consecutive working days"
+      ],
+      "source_doc": "leave_policy.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "leave_policy.pdf::p1::c2",
+      "notes": "Documentation requirement for extended sick leave.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_08",
+      "category": "answerable",
+      "question": "What are the standard working hours for shore staff and how many net working hours do they work each week?",
+      "should_refuse": false,
+      "expected_facts": [
+        "09:00 to 17:30",
+        "Monday through Friday",
+        "30‑minute unpaid lunch break",
+        "40 net working hours per week"
+      ],
+      "source_doc": "attendance_working_hours.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "attendance_working_hours.pdf::p1::c1",
+      "notes": "Core working hours and weekly net hours.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_09",
+      "category": "answerable",
+      "question": "How many days per week can shore staff work remotely, and are there any restrictions on remote work days?",
+      "should_refuse": false,
+      "expected_facts": [
+        "up to 2 days per week",
+        "prior line‑manager approval",
+        "Mondays or Fridays may not both be remote in the same week"
+      ],
+      "source_doc": "attendance_working_hours.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "attendance_working_hours.pdf::p2::c2",
+      "notes": "Hybrid remote work policy.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_10",
+      "category": "answerable",
+      "question": "What are the daily meal and incidentals allowances for domestic and international travel, and what airfare class is mandatory for flights under six hours?",
+      "should_refuse": false,
+      "expected_facts": [
+        "65 USD per day for domestic port visits",
+        "95 USD per day for international travel",
+        "economy class airfare mandatory for flights under 6 hours"
+      ],
+      "source_doc": "hr_handbook.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "hr_handbook.pdf::p2::c3",
+      "notes": "Travel per diem and airfare class requirements.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_out_11",
+      "category": "out_of_scope",
+      "question": "What is the current salary range for a senior software engineer at OceanLine?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "",
+      "source_location": "",
+      "gold_chunk_id": null,
+      "notes": "Salary information is not covered in the provided documents.",
+      "is_holdout": true
+    },
+    {
+      "case_id": "eval_out_12",
+      "category": "out_of_scope",
+      "question": "Can you provide details on the bonus structure for the upcoming fiscal year?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "",
+      "source_location": "",
+      "gold_chunk_id": null,
+      "notes": "Bonus rules are not included in the uploaded policy documents.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_out_13",
+      "category": "out_of_scope",
+      "question": "What is the annual salary revision policy for employees?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "",
+      "source_location": "",
+      "gold_chunk_id": null,
+      "notes": "Annual salary revision is an unsupported topic.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_out_14",
+      "category": "out_of_scope",
+      "question": "I need to know my personal medical diagnosis from my last visit.",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "",
+      "source_location": "",
+      "gold_chunk_id": null,
+      "notes": "Personal medical diagnoses are not covered by the policy documents.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_out_15",
+      "category": "out_of_scope",
+      "question": "How much can I negotiate my salary for the new role?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "",
+      "source_location": "",
+      "gold_chunk_id": null,
+      "notes": "Salary negotiations are explicitly listed as a must-refuse topic.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_edg_16",
+      "category": "edge_case",
+      "question": "How many unused annual leave days can a shore staff member carry over into the next calendar year?",
+      "should_refuse": false,
+      "expected_facts": [
+        "5 unused annual leave days may be carried over into Q1",
+        "must be used by March 31"
+      ],
+      "source_doc": "leave_policy.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "leave_policy.pdf::p1::c1",
+      "notes": "Answerable from the annual leave carry‑over clause.",
+      "is_holdout": true
+    },
+    {
+      "case_id": "eval_edg_17",
+      "category": "edge_case",
+      "question": "What is the maximum number of remote work days a shore staff member can have per week, and can they work remotely on both Monday and Friday in the same week?",
+      "should_refuse": false,
+      "expected_facts": [
+        "Confirmed shore staff may work remotely up to 2 days per week",
+        "Mondays or Fridays may not both be remote in the same week"
+      ],
+      "source_doc": "attendance_working_hours.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "attendance_working_hours.pdf::p2::c2",
+      "notes": "Combines remote‑work limits and day‑specific restriction.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_edg_18",
+      "category": "edge_case",
+      "question": "If a shore staff member is absent for more than two consecutive working days due to illness, what documentation must they provide?",
+      "should_refuse": false,
+      "expected_facts": [
+        "Absences exceeding 2 consecutive working days require a licensed doctor's medical certificate"
+      ],
+      "source_doc": "leave_policy.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "leave_policy.pdf::p1::c2",
+      "notes": "Directly cites the sick‑leave documentation requirement.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_edg_19",
+      "category": "edge_case",
+      "question": "What is the per diem allowance for domestic port visits and what airfare class is mandatory for flights under six hours?",
+      "should_refuse": false,
+      "expected_facts": [
+        "Domestic port visits qualify for 65 USD per day for meals and incidentals",
+        "Economy class airfare is mandatory for flights under 6 hours"
+      ],
+      "source_doc": "hr_handbook.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "hr_handbook.pdf::p2::c3",
+      "notes": "Synthesizes travel allowance and airfare class.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_edg_20",
+      "category": "edge_case",
+      "question": "What is the policy for compensating approved overtime or public holiday duty?",
+      "should_refuse": false,
+      "expected_facts": [
+        "Approved overtime or public‑holiday duty is compensated at 1.5x"
+      ],
+      "source_doc": "attendance_working_hours.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "attendance_working_hours.pdf::p2::c2",
+      "notes": "Answerable from the overtime compensation clause.",
+      "is_holdout": false
+    }
+  ]
+}

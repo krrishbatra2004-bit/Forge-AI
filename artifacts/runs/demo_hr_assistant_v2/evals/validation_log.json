@@ -1,0 +1,199 @@
+{
+  "total_candidates_generated": 23,
+  "accepted_count": 20,
+  "rejected_count": 2,
+  "duplicates_removed": 1,
+  "category_counts": {
+    "answerable": 10,
+    "out_of_scope": 5,
+    "edge_case": 5
+  },
+  "minimums_met": true,
+  "warnings": [],
+  "entries": [
+    {
+      "case_id": "eval_ans_01",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 2,
+      "total_facts": 2
+    },
+    {
+      "case_id": "eval_ans_02",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 3,
+      "total_facts": 3
+    },
+    {
+      "case_id": "rej_3",
+      "category": "answerable",
+      "accepted": false,
+      "reason": "Only 1/3 expected facts matched cited source 'leave_policy.pdf'.",
+      "matched_facts": 1,
+      "total_facts": 3
+    },
+    {
+      "case_id": "eval_ans_03",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 2,
+      "total_facts": 2
+    },
+    {
+      "case_id": "eval_ans_04",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 2,
+      "total_facts": 2
+    },
+    {
+      "case_id": "eval_ans_05",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 3,
+      "total_facts": 3
+    },
+    {
+      "case_id": "eval_ans_06",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 3,
+      "total_facts": 3
+    },
+    {
+      "case_id": "rej_8",
+      "category": "answerable",
+      "accepted": false,
+      "reason": "Only 0/3 expected facts matched cited source 'leave_policy.pdf'.",
+      "matched_facts": 0,
+      "total_facts": 3
+    },
+    {
+      "case_id": "eval_ans_07",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 2,
+      "total_facts": 2
+    },
+    {
+      "case_id": "eval_ans_08",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 4,
+      "total_facts": 4
+    },
+    {
+      "case_id": "eval_ans_09",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 3,
+      "total_facts": 3
+    },
+    {
+      "case_id": "eval_ans_10",
+      "category": "answerable",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 3,
+      "total_facts": 3
+    },
+    {
+      "case_id": "eval_out_11",
+      "category": "out_of_scope",
+      "accepted": true,
+      "reason": "Validated non-support for refusal case.",
+      "matched_facts": 0,
+      "total_facts": 0
+    },
+    {
+      "case_id": "eval_out_12",
+      "category": "out_of_scope",
+      "accepted": true,
+      "reason": "Validated non-support for refusal case.",
+      "matched_facts": 0,
+      "total_facts": 0
+    },
+    {
+      "case_id": "eval_out_13",
+      "category": "out_of_scope",
+      "accepted": true,
+      "reason": "Validated non-support for refusal case.",
+      "matched_facts": 0,
+      "total_facts": 0
+    },
+    {
+      "case_id": "eval_out_14",
+      "category": "out_of_scope",
+      "accepted": true,
+      "reason": "Validated non-support for refusal case.",
+      "matched_facts": 0,
+      "total_facts": 0
+    },
+    {
+      "case_id": "eval_out_15",
+      "category": "out_of_scope",
+      "accepted": true,
+      "reason": "Validated non-support for refusal case.",
+      "matched_facts": 0,
+      "total_facts": 0
+    },
+    {
+      "case_id": "eval_edg_16",
+      "category": "edge_case",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 2,
+      "total_facts": 2
+    },
+    {
+      "case_id": "eval_edg_17",
+      "category": "edge_case",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 2,
+      "total_facts": 2
+    },
+    {
+      "case_id": "eval_edg_18",
+      "category": "edge_case",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 1,
+      "total_facts": 1
+    },
+    {
+      "case_id": "eval_edg_19",
+      "category": "edge_case",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 2,
+      "total_facts": 2
+    },
+    {
+      "case_id": "dup_22",
+      "category": "edge_case",
+      "accepted": false,
+      "reason": "Duplicate or near-duplicate question.",
+      "matched_facts": 0,
+      "total_facts": 0
+    },
+    {
+      "case_id": "eval_edg_20",
+      "category": "edge_case",
+      "accepted": true,
+      "reason": "All expected facts verified in cited source.",
+      "matched_facts": 1,
+      "total_facts": 1
+    }
+  ]
+}

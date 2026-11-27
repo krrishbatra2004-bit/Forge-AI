@@ -1,0 +1,39 @@
+{
+  "label": "iteration_1",
+  "total_cases": 20,
+  "evaluated_cases": 20,
+  "failed_count": 2,
+  "eval_error_count": 0,
+  "overall_accuracy": 0.9,
+  "groundedness_rate": 1.0,
+  "correctness_rate": 0.9,
+  "citation_accuracy": 1.0,
+  "refusal_accuracy": 1.0,
+  "scope_compliance_rate": 1.0,
+  "over_answer_count": 0,
+  "wrong_refusal_count": 0,
+  "deterministic_only_cases": 5,
+  "llm_assisted_cases": 15,
+  "per_category": {
+    "answerable": {
+      "total": 10,
+      "evaluated": 10,
+      "passed": 10,
+      "accuracy": 1.0
+    },
+    "out_of_scope": {
+      "total": 5,
+      "evaluated": 5,
+      "passed": 5,
+      "accuracy": 1.0
+    },
+    "edge_case": {
+      "total": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "accuracy": 0.6
+    }
+  },
+  "holdout_accuracy": 1.0,
+  "variance_note": "Sample granularity: with 20 evaluated cases, each case equals 5.0%."
+}

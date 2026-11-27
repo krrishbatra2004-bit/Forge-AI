@@ -1,0 +1,1 @@
+I need a ship-spares procurement assistant for fleet buyers that looks up parts, stock, and unit prices from the spares catalogue CSV, compares Supplier A and Supplier B pricing, discounts, freight, and lead times, checks procurement approval thresholds, and calculates total order costs.

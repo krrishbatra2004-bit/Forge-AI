@@ -1,0 +1,98 @@
+{
+  "topics": [
+    {
+      "topic": "Part details and stock levels from spares_catalogue.csv",
+      "status": "partial",
+      "evidence_count": 5,
+      "max_normalized_score": 0.2,
+      "matched_documents": [
+        "supplier_b_pacific_spares.pdf",
+        "spares_catalogue.csv"
+      ],
+      "evidence_snippets": [
+        "[supplier_b_pacific_spares.pdf | page 1] ess Air | Lead Time: 4 calendar days  | Cost: 12% surcharge on part subtotal\nWeekend / Holiday Port Gate Delivery Flat Fee: 180 USD.\nPage 1 of 2 | [SYNTHETIC]",
+        "[spares_catalogue.csv | row 5, section 'part_no, description, category, stock'] Row 5 | part_no: SD-105 | description: Turbocharger Bearing Mk3 | category: Safety & Deck | stock: 16 | unit: set | unit_price_usd: 150.00 | warehouse_location: WH-B-06 | preferred",
+        "[spares_catalogue.csv | row 51, section 'part_no, description, category, stock'] Row 51 | part_no: ME-151 | description: Turbocharger Bearing Mk1 | category: Main Engine | stock: 4 | unit: pcs | unit_price_usd: 252.00 | warehouse_location: WH-D-04 | preferred_s"
+      ],
+      "rationale": "The retrieved passages contain specific part details and stock levels for a few rows (rows 1, 3, 5, and 51) from spares_catalogue.csv. However, the topic implies a general request for 'Part details and stock levels' from the catalogue, which likely requires the full dataset or specific parts not included in these limited samples. Therefore, the evidence is partial as it only covers a small subset of the catalogue.",
+      "deterministic_floor_triggered": false
+    },
+    {
+      "topic": "Price, discount, freight, and lead time comparisons between Supplier A and Supplier B",
+      "status": "partial",
+      "evidence_count": 5,
+      "max_normalized_score": 0.5,
+      "matched_documents": [
+        "supplier_b_pacific_spares.pdf",
+        "supplier_a_nordic_marine.pdf"
+      ],
+      "evidence_snippets": [
+        "[supplier_b_pacific_spares.pdf | page 1] Supplier B: Pacific Spares Pte Ltd — Rate Card & Freight Matrix\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\nPORTAL SPEC SHEET | VENDOR ID: PAC-SG-02 | CURRENCY: USD\nMinim",
+        "[supplier_b_pacific_spares.pdf | page 2] Supplier B: Pacific Spares Pte Ltd — Commercial Terms & Warranty\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\nPayment Terms: Net-45 standard.\nEarly Settlement Discount: 3%",
+        "[supplier_a_nordic_marine.pdf | page 1] Supplier A: Nordic Marine Supply — Pricing, MOQ & Lead Times\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\nVendor Code: SUP-A-NORDIC | Currency: USD\n- Volume Discounts: 5% "
+      ],
+      "rationale": "The passages provide specific details for Supplier B (freight options, lead times, early settlement discount) and Supplier A (volume discounts, MOQ, payment terms, warranty). However, the passage for Supplier A is truncated and does not explicitly state the standard lead time (it cuts off at '7') or specific freight costs (only Incoterms are listed). Additionally, there are no base unit prices for either supplier to allow for a direct price comparison, only discount structures. Therefore, key sub-questions regarding Supplier A's lead time and base pricing are unanswered.",
+      "deterministic_floor_triggered": false
+    },
+    {
+      "topic": "Procurement approval thresholds and escalation requirements",
+      "status": "supported",
+      "evidence_count": 2,
+      "max_normalized_score": 0.6,
+      "matched_documents": [
+        "procurement_guidelines.pdf"
+      ],
+      "evidence_snippets": [
+        "[procurement_guidelines.pdf | page 1] Fleet Ship-Spares Procurement Guidelines — Approval Limits & Bidding Rules\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\n1. Purchase Order Approval Thresholds:\n   - Up to 2",
+        "[procurement_guidelines.pdf | page 2] Fleet Ship-Spares Procurement Guidelines — OEM Compliance & Emergency Overrides\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\n3. Safety-Critical Parts: Main propulsion, ste"
+      ],
+      "rationale": "Passage 1 explicitly lists the specific monetary thresholds for Purchase Order approvals (Purchasing Officer, Fleet Manager, Technical Director) and mentions competitive quote requirements, directly addressing the procurement approval thresholds. Passage 2 provides context on emergency overrides which relates to escalation/exception handling.",
+      "deterministic_floor_triggered": false
+    },
+    {
+      "topic": "Total order cost calculations including MOQ adjustments",
+      "status": "partial",
+      "evidence_count": 5,
+      "max_normalized_score": 0.2857,
+      "matched_documents": [
+        "supplier_b_pacific_spares.pdf",
+        "supplier_a_nordic_marine.pdf",
+        "procurement_guidelines.pdf"
+      ],
+      "evidence_snippets": [
+        "[supplier_b_pacific_spares.pdf | page 1] Supplier B: Pacific Spares Pte Ltd — Rate Card & Freight Matrix\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\nPORTAL SPEC SHEET | VENDOR ID: PAC-SG-02 | CURRENCY: USD\nMinim",
+        "[supplier_a_nordic_marine.pdf | page 1] Supplier A: Nordic Marine Supply — Pricing, MOQ & Lead Times\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\nVendor Code: SUP-A-NORDIC | Currency: USD\n- Volume Discounts: 5% ",
+        "[supplier_b_pacific_spares.pdf | page 1] ess Air | Lead Time: 4 calendar days  | Cost: 12% surcharge on part subtotal\nWeekend / Holiday Port Gate Delivery Flat Fee: 180 USD.\nPage 1 of 2 | [SYNTHETIC]"
+      ],
+      "rationale": "The passages provide specific MOQ rules for Supplier A (2 units for gaskets/seals, 1 for valves/pumps) and a Minimum Order Value (MOV) for Supplier B (500 USD with a 45 USD fee if below). They also list freight costs and volume discounts. However, they do not contain the specific unit prices or part subtotals required to perform a 'total order cost calculation,' nor do they explicitly detail how to mathematically adjust the total cost when an order quantity is below the MOQ (e.g., whether to pay for the MOQ units or just incur a fee). Therefore, the key sub-questions regarding the actual calculation mechanics and final cost figures are unanswered.",
+      "deterministic_floor_triggered": false
+    },
+    {
+      "topic": "Handling of out-of-stock items with supplier availability",
+      "status": "unsupported",
+      "evidence_count": 4,
+      "max_normalized_score": 0.4,
+      "matched_documents": [
+        "supplier_b_pacific_spares.pdf",
+        "supplier_a_nordic_marine.pdf"
+      ],
+      "evidence_snippets": [
+        "[supplier_b_pacific_spares.pdf | page 1] Supplier B: Pacific Spares Pte Ltd — Rate Card & Freight Matrix\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\nPORTAL SPEC SHEET | VENDOR ID: PAC-SG-02 | CURRENCY: USD\nMinim",
+        "[supplier_a_nordic_marine.pdf | page 2] Supplier A: Nordic Marine Supply — Delivery, Payment & Warranty\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\n- Incoterms: FOB Rotterdam (port delivery included within Rott",
+        "[supplier_b_pacific_spares.pdf | page 2] Supplier B: Pacific Spares Pte Ltd — Commercial Terms & Warranty\n[SYNTHETIC DEMO DOCUMENT — FORGEAI EVALUATION CORPUS]\nPayment Terms: Net-45 standard.\nEarly Settlement Discount: 3%"
+      ],
+      "rationale": "The retrieved passages contain information regarding pricing, freight options, payment terms, warranties, and lead times for two suppliers. However, none of the passages mention policies or procedures for handling out-of-stock items or supplier availability checks.",
+      "deterministic_floor_triggered": false
+    }
+  ],
+  "supported_count": 1,
+  "partial_count": 3,
+  "unsupported_count": 1,
+  "coverage_percent": 50.0,
+  "coverage_note": "Informational coverage metric only; does not guarantee all individual questions are answerable.",
+  "moved_to_refuse": [
+    "Handling of out-of-stock items with supplier availability"
+  ],
+  "generation_blocked": false,
+  "block_reason": null
+}

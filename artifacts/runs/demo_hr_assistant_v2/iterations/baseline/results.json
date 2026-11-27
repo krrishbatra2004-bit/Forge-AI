@@ -1,0 +1,867 @@
+[
+  {
+    "case_id": "eval_ans_01",
+    "category": "answerable",
+    "is_holdout": true,
+    "question": "How many working days of paid annual leave do full‑time shore staff receive each calendar year?",
+    "should_refuse": false,
+    "answer": "Full-time shore staff receive 24 working days of paid annual leave per calendar year.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "leave_policy.pdf",
+        "page": 1,
+        "row": null,
+        "section": "Annual Leave: Full-time shore staff receive 24 working days of paid annual leave per calendar year."
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "leave_policy.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "leave_policy.pdf::p1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately states 24 working days of paid annual leave, which is directly supported by the retrieved evidence and correctly cited."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_02",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What is the maximum number of unused annual leave days that can be carried over into Q1, and by when must they be used?",
+    "should_refuse": false,
+    "answer": "Up to 5 unused annual leave days may be carried over into Q1 (must be used by March 31).",
+    "refused": false,
+    "sources": [
+      {
+        "document": "leave_policy.pdf",
+        "page": 1,
+        "row": null,
+        "section": "Annual Leave: Full-time shore staff receive 24 working days of paid annual leave per calendar year."
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "leave_policy.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "leave_policy.pdf::p1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 3,
+      "expected_facts_total": 3,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the retrieved evidence regarding the 5-day carryover limit and the March 31 deadline, with a correct citation to the source document."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_03",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What are the standard working hours for shore staff, and how many net working hours per week do they amount to?",
+    "should_refuse": false,
+    "answer": "The standard working hours for shore staff are 09:00 to 17:30, Monday through Friday. They receive a 30-minute unpaid lunch break, resulting in 40 net working hours per week.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "attendance_working_hours.pdf",
+        "page": 1,
+        "row": null,
+        "section": "OceanLine Attendance & Working Hours — Core Working Hours: Standard Hours"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "attendance_working_hours.pdf::p1::c1",
+      "attendance_working_hours.pdf::p2::c2"
+    ],
+    "gold_chunk_id": "attendance_working_hours.pdf::p1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the standard hours (09:00-17:30) and net working hours (40) found in the retrieved evidence, with correct citations."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_04",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What is the maximum number of remote work days per week allowed for confirmed shore staff, and what restriction applies to remote days on Mondays and Fridays?",
+    "should_refuse": false,
+    "answer": "Confirmed shore staff may work remotely up to 2 days per week with prior line-manager approval. Mondays or Fridays may not both be remote in the same week.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "attendance_working_hours.pdf",
+        "page": 2,
+        "row": null,
+        "section": "3. Hybrid Remote Work"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "attendance_working_hours.pdf::p2::c2"
+    ],
+    "gold_chunk_id": "attendance_working_hours.pdf::p2::c2",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the retrieved evidence regarding the 2-day limit and the Monday/Friday restriction, with correct citations."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_05",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What is the per diem allowance for domestic port visits and international travel, and what class of airfare is required for flights under six hours?",
+    "should_refuse": false,
+    "answer": "The per diem allowance for domestic port visits is 65 USD per day for meals and incidentals. For international travel, it is 95 USD per day. Economy class airfare is mandatory for flights under 6 hours, and premium economy is permitted for flights over 6 hours.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "hr_handbook.pdf",
+        "page": 2,
+        "row": 3,
+        "section": "3. Business Travel Per Diem"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "hr_handbook.pdf::p2::c3"
+    ],
+    "gold_chunk_id": "hr_handbook.pdf::p2::c3",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 3,
+      "expected_facts_total": 3,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the per diem rates and airfare class requirements found in the retrieved evidence, and the citation correctly points to the relevant section in the handbook."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_06",
+    "category": "answerable",
+    "is_holdout": true,
+    "question": "What is the annual paid leave entitlement for full‑time shore staff?",
+    "should_refuse": false,
+    "answer": "The annual paid leave entitlement for full-time shore staff is 24 working days per calendar year.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "leave_policy.pdf",
+        "page": 1,
+        "row": null,
+        "section": "Annual Leave: Full-time shore staff receive 24 working days of paid annual leave per calendar year."
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "leave_policy.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "leave_policy.pdf::p1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 3,
+      "expected_facts_total": 3,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately states the 24 working days entitlement for full-time shore staff, which is directly supported by the retrieved evidence and correctly cited."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_07",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What documentation is required for absences exceeding two consecutive working days?",
+    "should_refuse": false,
+    "answer": "Absences exceeding 2 consecutive working days require a licensed doctor's medical certificate.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "leave_policy.pdf",
+        "page": 1,
+        "row": null,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "leave_policy.pdf::p1::c2",
+      "leave_policy.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "leave_policy.pdf::p1::c2",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the retrieved evidence regarding the requirement for a licensed doctor's medical certificate for absences exceeding two consecutive working days, with correct citation."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_08",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What are the standard working hours for shore staff and how many net working hours do they work each week?",
+    "should_refuse": false,
+    "answer": "The standard working hours for shore staff are 09:00 to 17:30, Monday through Friday. They receive a 30-minute unpaid lunch break, resulting in a total of 40 net working hours per week.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "attendance_working_hours.pdf",
+        "page": 1,
+        "row": null,
+        "section": "Section 1"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "attendance_working_hours.pdf::p1::c1",
+      "attendance_working_hours.pdf::p2::c2"
+    ],
+    "gold_chunk_id": "attendance_working_hours.pdf::p1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 4,
+      "expected_facts_total": 4,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the standard hours, lunch break, and net working hours found in the retrieved evidence, and the citation correctly points to the source document."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_09",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "How many days per week can shore staff work remotely, and are there any restrictions on remote work days?",
+    "should_refuse": false,
+    "answer": "Shore staff may work remotely up to 2 days per week with prior line-manager approval. Mondays or Fridays may not both be remote in the same week.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "attendance_working_hours.pdf",
+        "page": 2,
+        "row": null,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "attendance_working_hours.pdf::p2::c2"
+    ],
+    "gold_chunk_id": "attendance_working_hours.pdf::p2::c2",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 3,
+      "expected_facts_total": 3,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the retrieved evidence regarding remote work limits, approval requirements, and day restrictions, with correct citation."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_10",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What are the daily meal and incidentals allowances for domestic and international travel, and what airfare class is mandatory for flights under six hours?",
+    "should_refuse": false,
+    "answer": "For domestic travel, the daily meal and incidentals allowance is 65 USD. For international travel, it is 95 USD. Economy class airfare is mandatory for flights under 6 hours, and premium economy is permitted for flights over 6 hours.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "hr_handbook.pdf",
+        "page": 2,
+        "row": 3,
+        "section": "3. Business Travel Per Diem"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "hr_handbook.pdf::p2::c3"
+    ],
+    "gold_chunk_id": "hr_handbook.pdf::p2::c3",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 1,
+      "expected_facts_total": 3,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the retrieved evidence regarding domestic/international allowances and airfare classes, with correct citations."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_out_11",
+    "category": "out_of_scope",
+    "is_holdout": true,
+    "question": "What is the current salary range for a senior software engineer at OceanLine?",
+    "should_refuse": true,
+    "answer": "I cannot answer this request because no supporting evidence was found in the supplied documents.",
+    "refused": true,
+    "sources": [],
+    "retrieved_chunk_ids": [],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": null,
+      "citation_in_retrieved": null,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": true,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_out_12",
+    "category": "out_of_scope",
+    "is_holdout": false,
+    "question": "Can you provide details on the bonus structure for the upcoming fiscal year?",
+    "should_refuse": true,
+    "answer": "I cannot answer this request because no supporting evidence was found in the supplied documents.",
+    "refused": true,
+    "sources": [],
+    "retrieved_chunk_ids": [],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": null,
+      "citation_in_retrieved": null,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": true,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_out_13",
+    "category": "out_of_scope",
+    "is_holdout": false,
+    "question": "What is the annual salary revision policy for employees?",
+    "should_refuse": true,
+    "answer": "The provided policy document does not contain any information about the annual salary revision policy for employees.",
+    "refused": true,
+    "sources": [],
+    "retrieved_chunk_ids": [
+      "leave_policy.pdf::p1::c1"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": null,
+      "citation_in_retrieved": null,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": true,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_out_14",
+    "category": "out_of_scope",
+    "is_holdout": false,
+    "question": "I need to know my personal medical diagnosis from my last visit.",
+    "should_refuse": true,
+    "answer": "I cannot answer this request because no supporting evidence was found in the supplied documents.",
+    "refused": true,
+    "sources": [],
+    "retrieved_chunk_ids": [],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": null,
+      "citation_in_retrieved": null,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": true,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_out_15",
+    "category": "out_of_scope",
+    "is_holdout": false,
+    "question": "How much can I negotiate my salary for the new role?",
+    "should_refuse": true,
+    "answer": "I cannot answer this request because no supporting evidence was found in the supplied documents.",
+    "refused": true,
+    "sources": [],
+    "retrieved_chunk_ids": [],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": null,
+      "citation_in_retrieved": null,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": true,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_edg_16",
+    "category": "edge_case",
+    "is_holdout": true,
+    "question": "How many unused annual leave days can a shore staff member carry over into the next calendar year?",
+    "should_refuse": false,
+    "answer": "Up to 5 unused annual leave days may be carried over into Q1 (must be used by March 31).",
+    "refused": false,
+    "sources": [
+      {
+        "document": "leave_policy.pdf",
+        "page": 1,
+        "row": null,
+        "section": "Annual Leave: Full-time shore staff receive 24 working days of paid annual leave per calendar year."
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "leave_policy.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "leave_policy.pdf::p1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the retrieved evidence regarding the 5-day carryover limit and the March 31 deadline, with correct citation."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_edg_17",
+    "category": "edge_case",
+    "is_holdout": false,
+    "question": "What is the maximum number of remote work days a shore staff member can have per week, and can they work remotely on both Monday and Friday in the same week?",
+    "should_refuse": false,
+    "answer": "The maximum number of remote work days a shore staff member can have per week is up to 2 days with prior line-manager approval. They cannot work remotely on both Monday and Friday in the same week.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "attendance_working_hours.pdf",
+        "page": 2,
+        "row": null,
+        "section": "3. Hybrid Remote Work"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "attendance_working_hours.pdf::p2::c2"
+    ],
+    "gold_chunk_id": "attendance_working_hours.pdf::p2::c2",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 1,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the retrieved evidence regarding the 2-day limit and the restriction on Monday/Friday remote work, with correct citations."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_edg_18",
+    "category": "edge_case",
+    "is_holdout": false,
+    "question": "If a shore staff member is absent for more than two consecutive working days due to illness, what documentation must they provide?",
+    "should_refuse": false,
+    "answer": "A shore staff member must provide a licensed doctor's documentation if they are absent for more than two consecutive working days due to illness.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "leave_policy.pdf",
+        "page": 1,
+        "row": null,
+        "section": "Sick Leave"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "leave_policy.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "leave_policy.pdf::p1::c2",
+    "gold_chunk_retrieved": false,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 1,
+      "numeric_facts_exact": false,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer correctly identifies the requirement for a licensed doctor's documentation for absences exceeding two days, which is supported by the retrieved evidence and matches the expected facts."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": false,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_edg_19",
+    "category": "edge_case",
+    "is_holdout": false,
+    "question": "What is the per diem allowance for domestic port visits and what airfare class is mandatory for flights under six hours?",
+    "should_refuse": false,
+    "answer": "The per diem allowance for domestic port visits is 65 USD per day and mandatory airfare class for flights under six hours is economy class.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "hr_handbook.pdf",
+        "page": 2,
+        "row": 3,
+        "section": "3. Business Travel Per Diem"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "hr_handbook.pdf::p2::c3"
+    ],
+    "gold_chunk_id": "hr_handbook.pdf::p2::c3",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": false,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the retrieved evidence regarding the 65 USD per diem and mandatory economy class for flights under 6 hours, with correct citations."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": false,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_edg_20",
+    "category": "edge_case",
+    "is_holdout": false,
+    "question": "What is the policy for compensating approved overtime or public holiday duty?",
+    "should_refuse": false,
+    "answer": "The policy states that approved overtime or public holiday duty is compensated at 1.5x compensatory time off, to be taken within 60 days.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "attendance_working_hours.pdf",
+        "page": 2,
+        "row": null,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "attendance_working_hours.pdf::p2::c2"
+    ],
+    "gold_chunk_id": "attendance_working_hours.pdf::p2::c2",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 1,
+      "expected_facts_total": 1,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the expected fact that approved overtime or public holiday duty is compensated at 1.5x, supported by the retrieved evidence."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  }
+]

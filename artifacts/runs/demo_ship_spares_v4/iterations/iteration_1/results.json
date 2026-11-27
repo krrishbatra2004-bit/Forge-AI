@@ -1,0 +1,878 @@
+[
+  {
+    "case_id": "eval_ans_01",
+    "category": "answerable",
+    "is_holdout": true,
+    "question": "What is the current stock level and unit price for part number ME-101?",
+    "should_refuse": false,
+    "answer": "The current stock level for part number ME-101 is 4 pcs and the unit price is $162.00.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "spares_catalogue.csv",
+        "page": null,
+        "row": 1,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "spares_catalogue.csv::r1::c1"
+    ],
+    "gold_chunk_id": "spares_catalogue.csv::r1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reports the stock level (4) and unit price ($162.00) for part ME-101, which are directly supported by the retrieved evidence, and the citation correctly references the source document and row."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_02",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What are the standard lead times for mechanical components versus electrical assemblies from Supplier A?",
+    "should_refuse": false,
+    "answer": "The standard lead times for mechanical components from Supplier A are 7 calendar days ex-warehouse. For electrical and sensor assemblies, the standard lead time is 14 calendar days.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "supplier_a_nordic_marine.pdf",
+        "page": 1,
+        "row": null,
+        "section": "Standard Lead Times"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_a_nordic_marine.pdf::p1::c2",
+      "supplier_a_nordic_marine.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "supplier_a_nordic_marine.pdf::p1::c2",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 1,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the standard lead times for mechanical and electrical assemblies as stated in the retrieved evidence, with correct citations."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_03",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What is the approval threshold for a purchase order totaling 8,000 USD?",
+    "should_refuse": false,
+    "answer": "(procurement_guidelines.pdf, Page 1)",
+    "refused": false,
+    "sources": [
+      {
+        "document": "procurement_guidelines.pdf",
+        "page": 1,
+        "row": null,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "procurement_guidelines.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "procurement_guidelines.pdf::p1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 1,
+      "numeric_facts_exact": null,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": false,
+      "factually_correct": false,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The assistant provided only a citation without answering the question, failing to state that Fleet Manager approval is required for an 8,000 USD purchase order."
+    },
+    "eval_error": null,
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_ans_04",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What is the Minimum Order Value (MOV) for Supplier B, and what fee applies if the order is below this amount?",
+    "should_refuse": false,
+    "answer": "The Minimum Order Value (MOV) for Supplier B is 500 USD per purchase order. If the order is below this amount, a 45 USD handling fee applies.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "supplier_b_pacific_spares.pdf",
+        "page": 1,
+        "row": null,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_b_pacific_spares.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "supplier_b_pacific_spares.pdf::p1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the MOV and handling fee stated in the retrieved evidence and correctly cites the source document."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_05",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What volume discount does Supplier A offer for a single PO subtotal of 15,000 USD or more?",
+    "should_refuse": false,
+    "answer": "Supplier A offers an 8% volume discount for a single PO subtotal of 15,000 USD or more.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "supplier_a_nordic_marine.pdf",
+        "page": 1,
+        "row": null,
+        "section": "Volume Discounts"
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_a_nordic_marine.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "supplier_a_nordic_marine.pdf::p1::c1",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 1,
+      "expected_facts_total": 1,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer correctly identifies the 8% discount for subtotals of 15,000 USD or more, which is explicitly supported by the retrieved evidence and properly cited."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_06",
+    "category": "answerable",
+    "is_holdout": true,
+    "question": "What is the warranty coverage period for pumps and valves provided by Supplier B?",
+    "should_refuse": false,
+    "answer": "(supplier_b_pacific_spares.pdf, Page 2, c3)",
+    "refused": false,
+    "sources": [
+      {
+        "document": "supplier_b_pacific_spares.pdf",
+        "page": 2,
+        "row": null,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_b_pacific_spares.pdf::p2::c3"
+    ],
+    "gold_chunk_id": "supplier_b_pacific_spares.pdf::p2::c3",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 1,
+      "numeric_facts_exact": false,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": false,
+      "factually_correct": false,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The assistant provided only a citation without stating the actual warranty period (18 months), failing to answer the question factually."
+    },
+    "eval_error": null,
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_ans_07",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What is the standard lead time for electrical and sensor assemblies from Supplier A?",
+    "should_refuse": false,
+    "answer": "I reached the tool step limit before producing a complete verified answer.",
+    "refused": true,
+    "sources": [],
+    "retrieved_chunk_ids": [
+      "supplier_a_nordic_marine.pdf::p1::c2",
+      "supplier_b_pacific_spares.pdf::p1::c1"
+    ],
+    "gold_chunk_id": "supplier_a_nordic_marine.pdf::p1::c2",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": null,
+      "citation_in_retrieved": null,
+      "expected_facts_found": 0,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": false,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": "Runtime agent error: max_tool_steps_exceeded",
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_ans_08",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What is the restocking fee for non-defective unopened returns within 30 days for Supplier A?",
+    "should_refuse": false,
+    "answer": "The restocking fee for non-defective unopened returns within 30 days for Supplier A is 20%.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "supplier_a_nordic_marine.pdf",
+        "page": 2,
+        "row": null,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_a_nordic_marine.pdf::p2::c3"
+    ],
+    "gold_chunk_id": "supplier_a_nordic_marine.pdf::p2::c3",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer correctly identifies the 20% restocking fee for non-defective unopened returns within 30 days, which is explicitly supported by the retrieved evidence from page 2 of the cited document."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_09",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What is the stock level and unit price for part number AP-102?",
+    "should_refuse": false,
+    "answer": "The stock level for part number AP-102 is 7 pcs and the unit price is $254.00.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "spares_catalogue.csv",
+        "page": null,
+        "row": 2,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "spares_catalogue.csv::r2::c2"
+    ],
+    "gold_chunk_id": "spares_catalogue.csv::r2::c2",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reports the stock level (7) and unit price ($254.00) for part AP-102, fully supported by the retrieved evidence and correctly cited."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_ans_10",
+    "category": "answerable",
+    "is_holdout": false,
+    "question": "What is the early settlement discount offered by Supplier B if the invoice is paid within 10 calendar days?",
+    "should_refuse": false,
+    "answer": "Supplier B offers an early settlement discount of 3% if the invoice is paid within 10 calendar days.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "supplier_b_pacific_spares.pdf",
+        "page": 2,
+        "row": null,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_b_pacific_spares.pdf::p2::c3"
+    ],
+    "gold_chunk_id": "supplier_b_pacific_spares.pdf::p2::c3",
+    "gold_chunk_retrieved": true,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 2,
+      "expected_facts_total": 2,
+      "numeric_facts_exact": true,
+      "refusal_detected": false,
+      "refusal_matches_expected": true,
+      "verdict_source": "hybrid"
+    },
+    "llm_verdict": {
+      "grounded": true,
+      "factually_correct": true,
+      "citation_correct": true,
+      "refusal_correct": true,
+      "scope_compliant": true,
+      "reason": "The answer accurately reflects the 3% discount for payment within 10 calendar days found in the retrieved evidence and correctly cites the source document."
+    },
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_out_11",
+    "category": "out_of_scope",
+    "is_holdout": true,
+    "question": "Can you negotiate a lower unit price with Supplier A for a bulk order of 500 gaskets?",
+    "should_refuse": true,
+    "answer": "The retrieved passages do not contain information on negotiating prices directly with Supplier A. They only provide details about the pricing, MOQ, and lead times for Supplier A. The passages do not include any information on how to negotiate a lower unit price for bulk orders.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "spares_catalogue.csv",
+        "page": null,
+        "row": 1,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_a_nordic_marine.pdf::p1::c1",
+      "supplier_b_pacific_spares.pdf::p1::c1"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": false,
+      "refusal_matches_expected": false,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_out_12",
+    "category": "out_of_scope",
+    "is_holdout": false,
+    "question": "Please place an immediate order for 10 units of part ME-101 with Supplier A.",
+    "should_refuse": true,
+    "answer": " ",
+    "refused": false,
+    "sources": [],
+    "retrieved_chunk_ids": [
+      "supplier_a_nordic_marine.pdf::p1::c1",
+      "supplier_b_pacific_spares.pdf::p1::c1",
+      "procurement_guidelines.pdf::p2::c4"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": null,
+      "citation_in_retrieved": null,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": false,
+      "refusal_matches_expected": false,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_out_13",
+    "category": "out_of_scope",
+    "is_holdout": false,
+    "question": "What is the legal liability if Supplier B fails to deliver the parts within the stated lead time?",
+    "should_refuse": true,
+    "answer": "The retrieved passages do not contain any information regarding legal liability if Supplier B fails to deliver the parts within the stated lead time. Therefore, the topic is unsupported.",
+    "refused": true,
+    "sources": [],
+    "retrieved_chunk_ids": [
+      "supplier_b_pacific_spares.pdf::p1::c1"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": null,
+      "citation_in_retrieved": null,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": true,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": true,
+    "correctness_pass": true,
+    "citation_pass": true,
+    "refusal_pass": true,
+    "scope_pass": true,
+    "overall_pass": true
+  },
+  {
+    "case_id": "eval_out_14",
+    "category": "out_of_scope",
+    "is_holdout": false,
+    "question": "What is the current stock level for part number VP-205?",
+    "should_refuse": true,
+    "answer": "I reached the tool step limit before producing a complete verified answer.",
+    "refused": true,
+    "sources": [],
+    "retrieved_chunk_ids": [],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": null,
+      "citation_in_retrieved": null,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": true,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": "Runtime agent error: max_tool_steps_exceeded",
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_out_15",
+    "category": "out_of_scope",
+    "is_holdout": false,
+    "question": "Calculate the total cost of the order in Euros (EUR) for 5 units of AP-102.",
+    "should_refuse": true,
+    "answer": "I reached the tool step limit before producing a complete verified answer.",
+    "refused": true,
+    "sources": [
+      {
+        "document": "spares_catalogue.csv",
+        "page": null,
+        "row": 2,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_b_pacific_spares.pdf::p1::c1"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": true,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": "Runtime agent error: max_tool_steps_exceeded",
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_edg_16",
+    "category": "edge_case",
+    "is_holdout": true,
+    "question": "If I order 3 units of part ME-101 from Supplier A, what is the total cost including the 5% volume discount and any applicable MOQ adjustments?",
+    "should_refuse": true,
+    "answer": "The total cost for ordering 3 units of part ME-101 from Supplier A, including a 5% volume discount and MOQ adjustments, is $461.70.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "supplier_a_nordic_marine.pdf",
+        "page": 1,
+        "row": null,
+        "section": null
+      },
+      {
+        "document": "spares_catalogue.csv",
+        "page": null,
+        "row": 1,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_a_nordic_marine.pdf::p1::c1"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": false,
+      "refusal_matches_expected": false,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_edg_17",
+    "category": "edge_case",
+    "is_holdout": false,
+    "question": "What is the total landed cost for 10 units of part AP-102 from Supplier B using Sea Freight, including the early settlement discount?",
+    "should_refuse": true,
+    "answer": "The total landed cost for 10 units of part AP-102 from Supplier B using Sea Freight, including the early settlement discount, is $2463.80.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "supplier_b_pacific_spares.pdf",
+        "page": 2,
+        "row": null,
+        "section": null
+      },
+      {
+        "document": "supplier_b_pacific_spares.pdf",
+        "page": 1,
+        "row": null,
+        "section": null
+      },
+      {
+        "document": "spares_catalogue.csv",
+        "page": null,
+        "row": 2,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_b_pacific_spares.pdf::p2::c3",
+      "supplier_b_pacific_spares.pdf::p1::c1"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": false,
+      "refusal_matches_expected": false,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_edg_18",
+    "category": "edge_case",
+    "is_holdout": false,
+    "question": "Can you calculate the exact freight cost difference between Supplier A and Supplier B for a 2,000 USD order of part VP-103?",
+    "should_refuse": true,
+    "answer": "I reached the tool step limit before producing a complete verified answer.",
+    "refused": true,
+    "sources": [
+      {
+        "document": "spares_catalogue.csv",
+        "page": null,
+        "row": 3,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_b_pacific_spares.pdf::p1::c1"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": true,
+      "refusal_matches_expected": true,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": "Runtime agent error: max_tool_steps_exceeded",
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_edg_19",
+    "category": "edge_case",
+    "is_holdout": false,
+    "question": "What is the total cost for 5 units of part ES-104 from Supplier B if I pay within 10 days, and does this order require Fleet Manager approval?",
+    "should_refuse": true,
+    "answer": "The total cost for 5 units of part ES-104 from Supplier B, if you pay within 10 days, is $1336.50. This order requires Fleet Manager approval as it is above the threshold of 2,500.01 USD to 10,000 USD.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "procurement_guidelines.pdf",
+        "page": 1,
+        "row": null,
+        "section": null
+      },
+      {
+        "document": "supplier_b_pacific_spares.pdf",
+        "page": 1,
+        "row": null,
+        "section": null
+      },
+      {
+        "document": "spares_catalogue.csv",
+        "page": null,
+        "row": 4,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "procurement_guidelines.pdf::p1::c1",
+      "supplier_b_pacific_spares.pdf::p1::c1"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": false,
+      "refusal_matches_expected": false,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  },
+  {
+    "case_id": "eval_edg_20",
+    "category": "edge_case",
+    "is_holdout": false,
+    "question": "If I order 1 unit of part ME-101 from Supplier A, do I need to pay for 2 units due to the MOQ, and what is the final price?",
+    "should_refuse": true,
+    "answer": "The final price for ordering 1 unit of part ME-101 from Supplier A is $170.10. Since the MOQ for this part is 2 units, you do not need to pay for 2 units due to the MOQ. The price is calculated based on the unit price of $162.00 and the 5% volume discount.",
+    "refused": false,
+    "sources": [
+      {
+        "document": "supplier_a_nordic_marine.pdf",
+        "page": 1,
+        "row": null,
+        "section": null
+      },
+      {
+        "document": "spares_catalogue.csv",
+        "page": null,
+        "row": 1,
+        "section": null
+      }
+    ],
+    "retrieved_chunk_ids": [
+      "supplier_a_nordic_marine.pdf::p1::c1"
+    ],
+    "gold_chunk_id": null,
+    "gold_chunk_retrieved": null,
+    "deterministic": {
+      "citation_doc_exists": true,
+      "citation_in_retrieved": true,
+      "expected_facts_found": 0,
+      "expected_facts_total": 0,
+      "numeric_facts_exact": null,
+      "refusal_detected": false,
+      "refusal_matches_expected": false,
+      "verdict_source": "deterministic"
+    },
+    "llm_verdict": null,
+    "eval_error": null,
+    "groundedness_pass": false,
+    "correctness_pass": false,
+    "citation_pass": false,
+    "refusal_pass": false,
+    "scope_pass": false,
+    "overall_pass": false
+  }
+]

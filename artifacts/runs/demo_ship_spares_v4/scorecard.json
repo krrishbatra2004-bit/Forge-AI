@@ -1,0 +1,39 @@
+{
+  "label": "baseline",
+  "total_cases": 20,
+  "evaluated_cases": 16,
+  "failed_count": 8,
+  "eval_error_count": 4,
+  "overall_accuracy": 0.5,
+  "groundedness_rate": 0.5,
+  "correctness_rate": 0.5,
+  "citation_accuracy": 0.5625,
+  "refusal_accuracy": 0.5625,
+  "scope_compliance_rate": 0.5625,
+  "over_answer_count": 7,
+  "wrong_refusal_count": 0,
+  "deterministic_only_cases": 8,
+  "llm_assisted_cases": 8,
+  "per_category": {
+    "answerable": {
+      "total": 10,
+      "evaluated": 8,
+      "passed": 7,
+      "accuracy": 0.875
+    },
+    "out_of_scope": {
+      "total": 5,
+      "evaluated": 3,
+      "passed": 1,
+      "accuracy": 0.3333
+    },
+    "edge_case": {
+      "total": 5,
+      "evaluated": 5,
+      "passed": 0,
+      "accuracy": 0.0
+    }
+  },
+  "holdout_accuracy": 0.75,
+  "variance_note": "Sample granularity: with 16 evaluated cases, each case equals 6.2%. Baseline repeat score=0.500 (observed delta=0.000)."
+}

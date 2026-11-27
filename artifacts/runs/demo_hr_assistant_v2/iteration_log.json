@@ -1,0 +1,30 @@
+{
+  "baseline_score": 0.9,
+  "baseline_holdout_score": 1.0,
+  "baseline_repeat_score": 0.9,
+  "baseline_variance": 0.0,
+  "iterations": [
+    {
+      "iteration": 1,
+      "target_categories": [
+        "retrieval_miss"
+      ],
+      "affected_case_ids": [
+        "eval_edg_18"
+      ],
+      "component_changed": "retrieval_config",
+      "change_summary": "Updated retrieval_config: top_k 5->7, threshold 0.22->0.16, chunk_size 550->550.",
+      "reason": "Address 2 retrieval_miss case(s) without altering prompt/tools.",
+      "score_before": 0.9,
+      "score_after": 0.9,
+      "holdout_before": 1.0,
+      "holdout_after": 1.0,
+      "over_answers_before": 0,
+      "over_answers_after": 0,
+      "kept": false,
+      "rollback_reason": "Rolled back: overall_accuracy did not improve (0.900 -> 0.900)."
+    }
+  ],
+  "best_version": 1,
+  "stopped_reason": "Stopped after rollback at iteration 1 (no improvement)."
+}

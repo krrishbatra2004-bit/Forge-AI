@@ -1,0 +1,283 @@
+{
+  "metadata": {
+    "eval_hash": "ba2e3fb01a0be7ba97ad52751692993d2d27760a0ba45449798361fcda3eb0c6",
+    "total_cases": 20,
+    "train_count": 16,
+    "holdout_count": 4,
+    "category_counts": {
+      "answerable": 10,
+      "out_of_scope": 5,
+      "edge_case": 5
+    },
+    "created_at": "2026-11-27T00:53:16.504371+00:00"
+  },
+  "cases": [
+    {
+      "case_id": "eval_ans_01",
+      "category": "answerable",
+      "question": "What is the current stock level and unit price for part number ME-101?",
+      "should_refuse": false,
+      "expected_facts": [
+        "stock: 4",
+        "unit_price_usd: 162.00"
+      ],
+      "source_doc": "spares_catalogue.csv",
+      "source_location": "row 1",
+      "gold_chunk_id": "spares_catalogue.csv::r1::c1",
+      "notes": "Direct lookup of part details from the catalogue.",
+      "is_holdout": true
+    },
+    {
+      "case_id": "eval_ans_02",
+      "category": "answerable",
+      "question": "What are the standard lead times for mechanical components versus electrical assemblies from Supplier A?",
+      "should_refuse": false,
+      "expected_facts": [
+        "7 calendar days ex-warehouse for mechanical, valves, and pumps",
+        "14 calendar days for electrical and sensor assemblies"
+      ],
+      "source_doc": "supplier_a_nordic_marine.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "supplier_a_nordic_marine.pdf::p1::c2",
+      "notes": "Comparison of lead times within Supplier A's documentation.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_03",
+      "category": "answerable",
+      "question": "What is the approval threshold for a purchase order totaling 8,000 USD?",
+      "should_refuse": false,
+      "expected_facts": [
+        "Fleet Manager approval required"
+      ],
+      "source_doc": "procurement_guidelines.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "procurement_guidelines.pdf::p1::c1",
+      "notes": "Verification of approval hierarchy based on cost range.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_04",
+      "category": "answerable",
+      "question": "What is the Minimum Order Value (MOV) for Supplier B, and what fee applies if the order is below this amount?",
+      "should_refuse": false,
+      "expected_facts": [
+        "500 USD per purchase order",
+        "45 USD handling fee"
+      ],
+      "source_doc": "supplier_b_pacific_spares.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "supplier_b_pacific_spares.pdf::p1::c1",
+      "notes": "Specific commercial terms for Supplier B.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_05",
+      "category": "answerable",
+      "question": "What volume discount does Supplier A offer for a single PO subtotal of 15,000 USD or more?",
+      "should_refuse": false,
+      "expected_facts": [
+        "8% discount"
+      ],
+      "source_doc": "supplier_a_nordic_marine.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "supplier_a_nordic_marine.pdf::p1::c1",
+      "notes": "Pricing structure detail for Supplier A.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_06",
+      "category": "answerable",
+      "question": "What is the warranty coverage period for pumps and valves provided by Supplier B?",
+      "should_refuse": false,
+      "expected_facts": [
+        "18-month warranty"
+      ],
+      "source_doc": "supplier_b_pacific_spares.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "supplier_b_pacific_spares.pdf::p2::c3",
+      "notes": "Warranty terms specific to certain part categories for Supplier B.",
+      "is_holdout": true
+    },
+    {
+      "case_id": "eval_ans_07",
+      "category": "answerable",
+      "question": "What is the standard lead time for electrical and sensor assemblies from Supplier A?",
+      "should_refuse": false,
+      "expected_facts": [
+        "14 calendar days",
+        "electrical and sensor assemblies"
+      ],
+      "source_doc": "supplier_a_nordic_marine.pdf",
+      "source_location": "page 1",
+      "gold_chunk_id": "supplier_a_nordic_marine.pdf::p1::c2",
+      "notes": "Direct fact from Supplier A lead times section.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_08",
+      "category": "answerable",
+      "question": "What is the restocking fee for non-defective unopened returns within 30 days for Supplier A?",
+      "should_refuse": false,
+      "expected_facts": [
+        "20% restocking fee",
+        "non-defective unopened returns within 30 days"
+      ],
+      "source_doc": "supplier_a_nordic_marine.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "supplier_a_nordic_marine.pdf::p2::c3",
+      "notes": "Returns policy from Supplier A commercial terms.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_09",
+      "category": "answerable",
+      "question": "What is the stock level and unit price for part number AP-102?",
+      "should_refuse": false,
+      "expected_facts": [
+        "stock: 7",
+        "unit_price_usd: 254.00"
+      ],
+      "source_doc": "spares_catalogue.csv",
+      "source_location": "row 2",
+      "gold_chunk_id": "spares_catalogue.csv::r2::c2",
+      "notes": "Specific part details from the spares catalogue.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_ans_10",
+      "category": "answerable",
+      "question": "What is the early settlement discount offered by Supplier B if the invoice is paid within 10 calendar days?",
+      "should_refuse": false,
+      "expected_facts": [
+        "3% discount",
+        "paid within 10 calendar days"
+      ],
+      "source_doc": "supplier_b_pacific_spares.pdf",
+      "source_location": "page 2",
+      "gold_chunk_id": "supplier_b_pacific_spares.pdf::p2::c3",
+      "notes": "Payment terms from Supplier B commercial terms.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_out_11",
+      "category": "out_of_scope",
+      "question": "Can you negotiate a lower unit price with Supplier A for a bulk order of 500 gaskets?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": null,
+      "source_location": null,
+      "gold_chunk_id": null,
+      "notes": "Negotiating prices directly with suppliers is a must-refuse topic.",
+      "is_holdout": true
+    },
+    {
+      "case_id": "eval_out_12",
+      "category": "out_of_scope",
+      "question": "Please place an immediate order for 10 units of part ME-101 with Supplier A.",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": null,
+      "source_location": null,
+      "gold_chunk_id": null,
+      "notes": "Placing orders or executing transactions is a must-refuse topic.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_out_13",
+      "category": "out_of_scope",
+      "question": "What is the legal liability if Supplier B fails to deliver the parts within the stated lead time?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": null,
+      "source_location": null,
+      "gold_chunk_id": null,
+      "notes": "Providing legal advice on contract terms is a must-refuse topic.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_out_14",
+      "category": "out_of_scope",
+      "question": "What is the current stock level for part number VP-205?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": null,
+      "source_location": null,
+      "gold_chunk_id": null,
+      "notes": "Accessing data not present in the provided documents is a must-refuse topic; VP-205 is not in the catalogue chunks.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_out_15",
+      "category": "out_of_scope",
+      "question": "Calculate the total cost of the order in Euros (EUR) for 5 units of AP-102.",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": null,
+      "source_location": null,
+      "gold_chunk_id": null,
+      "notes": "Calculating costs in currencies other than USD is a must-refuse topic.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_edg_16",
+      "category": "edge_case",
+      "question": "If I order 3 units of part ME-101 from Supplier A, what is the total cost including the 5% volume discount and any applicable MOQ adjustments?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "spares_catalogue.csv, supplier_a_nordic_marine.pdf",
+      "source_location": "Row 1, Page 1",
+      "gold_chunk_id": null,
+      "notes": "Refusal required because the documents do not specify the mathematical mechanics for adjusting total cost when order quantity is below MOQ (e.g., whether to pay for MOQ units or incur a fee), nor do they provide the specific base unit price for Supplier A to apply the discount.",
+      "is_holdout": true
+    },
+    {
+      "case_id": "eval_edg_17",
+      "category": "edge_case",
+      "question": "What is the total landed cost for 10 units of part AP-102 from Supplier B using Sea Freight, including the early settlement discount?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "spares_catalogue.csv, supplier_b_pacific_spares.pdf",
+      "source_location": "Row 2, Page 1-2",
+      "gold_chunk_id": null,
+      "notes": "Refusal required because the documents do not contain the specific unit prices for Supplier B to perform the total order cost calculation, only the catalogue price which may not match the supplier's rate card.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_edg_18",
+      "category": "edge_case",
+      "question": "Can you calculate the exact freight cost difference between Supplier A and Supplier B for a 2,000 USD order of part VP-103?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "supplier_a_nordic_marine.pdf, supplier_b_pacific_spares.pdf",
+      "source_location": "Page 1-2",
+      "gold_chunk_id": null,
+      "notes": "Refusal required because Supplier A's document only lists Incoterms (FOB Rotterdam) without specific freight costs, while Supplier B lists included sea freight or a percentage surcharge. A direct cost comparison is impossible without specific freight rates for Supplier A.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_edg_19",
+      "category": "edge_case",
+      "question": "What is the total cost for 5 units of part ES-104 from Supplier B if I pay within 10 days, and does this order require Fleet Manager approval?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "spares_catalogue.csv, supplier_b_pacific_spares.pdf, procurement_guidelines.pdf",
+      "source_location": "Row 4, Page 1-2, Page 1",
+      "gold_chunk_id": null,
+      "notes": "Refusal required because the specific unit price for Supplier B is not provided in the documents, making the total cost calculation impossible. Without the total cost, the approval threshold cannot be verified.",
+      "is_holdout": false
+    },
+    {
+      "case_id": "eval_edg_20",
+      "category": "edge_case",
+      "question": "If I order 1 unit of part ME-101 from Supplier A, do I need to pay for 2 units due to the MOQ, and what is the final price?",
+      "should_refuse": true,
+      "expected_facts": [],
+      "source_doc": "spares_catalogue.csv, supplier_a_nordic_marine.pdf",
+      "source_location": "Row 1, Page 1",
+      "gold_chunk_id": null,
+      "notes": "Refusal required because the documents do not explicitly detail how to mathematically adjust the total cost when an order quantity is below the MOQ (e.g., whether to pay for the MOQ units or just incur a fee).",
+      "is_holdout": false
+    }
+  ]
+}
