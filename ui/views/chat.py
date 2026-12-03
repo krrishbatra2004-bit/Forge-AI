@@ -85,9 +85,12 @@ def render_chat_panel(chosen_path: Path, run_key: str, cfg, key_prefix: str = "c
     for msg in st.session_state[hist_key]:
         with st.chat_message(msg["role"]):
             st.markdown(msg["content"])
+            if msg.get("error"):
+                st.error(f"Runtime Error: {msg['error']}")
             if msg.get("citations"):
                 render_citations(msg["citations"])
-            _render_status_notices(bool(msg.get("refused")), bool(msg.get("not_grounded")))
+            if not msg.get("error"):
+                _render_status_notices(bool(msg.get("refused")), bool(msg.get("not_grounded")))
             if msg.get("tool_calls"):
                 with st.expander("Tool Calls", expanded=False):
                     for tc in msg["tool_calls"]:
@@ -111,13 +114,17 @@ def render_chat_panel(chosen_path: Path, run_key: str, cfg, key_prefix: str = "c
                     st.markdown(resp.answer)
 
                     msg_data: dict = {"role": "assistant", "content": resp.answer}
+                    if resp.error:
+                        st.error(f"Runtime Error: {resp.error}")
+                        msg_data["error"] = resp.error
                     if resp.sources:
                         cits = [s.model_dump() for s in resp.sources]
                         render_citations(cits)
                         msg_data["citations"] = cits
 
                     not_grounded = not resp.grounded and not resp.refused
-                    _render_status_notices(resp.refused, not_grounded)
+                    if not resp.error:
+                        _render_status_notices(resp.refused, not_grounded)
                     if resp.refused:
                         msg_data["refused"] = True
                     if not_grounded:
